@@ -413,10 +413,13 @@ Remember our single neuron example, where we trained a neuron to solve basic AND
 <img width="426" height="410" alt="example 2" src="https://github.com/user-attachments/assets/527a0f04-4c70-4467-9076-5c574ff9cff7" />
 <img width="426" height="410" alt="example 3" src="https://github.com/user-attachments/assets/827eb087-dec0-4b13-8c32-c5955d3c0968" />
 
+AND gate problems only really have a single different answer.
 
-But what if we gave our neural network something more complicated, like identifying cats and dogs in images?
+But what if we gave our neural network something more complicated, like a XOR gate?
 
-Cats and dogs can look completely different depending on their breed, position, lighting, and a bunch of other factors. Because of this, the relationship between the image's pixels and whether it's a cat or dog is much more complicated. We generally can't just draw a single straight line to separate all images of cats from dogs.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ebda5ff2-487f-4b62-8cf0-c55be4bce8d1" />
+
+Here we have more than 1 different answers, we have 2 now (crazy right?). But this is something a single neuron would never be able to do, in this case, you would need 2 neurons.
 
 This is where nonlinear activation functions come in. They allow neural networks to learn more complicated relationships by introducing nonlinearity between layers. Without them, stacking even 100 dense layers would still be mathematically equivalent to having a single dense layer.
 
