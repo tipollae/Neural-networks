@@ -425,5 +425,19 @@ This is where nonlinear activation functions come in. They allow neural networks
 
 With nonlinear activation functions, those layers can work together to learn patterns that a single linear transformation couldn't represent.
 
+```javascript
+function ReLU(matrix){
+    for (let i = 0; i < matrix.length; i++){
+        for (let j = 0; j < matrix[i].length; j++){
+            matrix[i][j] = Math.max(0, matrix[i][j])
+        }
+    }
+    return matrix;
+}
+
+```
+
+Wow so complicated (It's suprisingly really simple). The activation function I'll be using is ReLU, where values that are 0 or negative become minimized to 0.
+
 ## 20th November:
 ### ----- (backPropogation.js) -----
